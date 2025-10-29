@@ -2,6 +2,8 @@
 
 《计算机学报》Typst 模板，用于撰写符合计算机学报格式要求的论文。
 
+效果见 [template/main.pdf](template/main.pdf)。
+
 ## 快速开始
 
 ```bash
